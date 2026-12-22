@@ -1,0 +1,10 @@
+# One row per edition of SDD. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2004	1	ets	May 2004	Ajaccio, France	
+2	2005	2				
+3	2006	3	itc	October 26-27, 2006	Santa Clara, CA, USA	https://ieee-tttc.org/ebshistory/2006/2006-09-25%20SDD06%20CfP.html
+4	2007	4	ets	May 23-24, 2007	Freiburg, Germany	https://www.ieee-tttc.org/ebshistory/2007/2007-05-01%20SDD%20CfPp.html
+5	2008	5				
+6	2010	6	date	March 12, 2010	Dresden, Germany	https://past.date-conference.com/date10/content/w4-sdd-silicon-debug-and-diagnosis
+7	2011	7				
+8	2012	8	itc	November 8-9, 2012	Anaheim, CA, USA	http://sdd.tttc-events.org/12/program.html

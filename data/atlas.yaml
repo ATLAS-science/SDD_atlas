@@ -1,0 +1,21 @@
+# Settings of the SDD atlas. Read by tools/build_atlas.py.
+id: sdd
+short: "SDD"
+name: "IEEE International Workshop on Silicon Debug and Diagnosis"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/SDD_atlas
+site: https://atlas-science.github.io/SDD_atlas/
+intro: >-
+  Every circle is a person who gave a paper, a poster or a talk at the IEEE International Workshop on Silicon Debug and Diagnosis (SDD):
+  a workshop on finding out why a new chip does not work, when it is already made and nobody can look inside with the naked eye. It met with the test conferences ITC and ETS in most years that are known, and with DATE in Dresden in 2010.
+  It had its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp and from the programme pages of the workshop.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes of 2004, 2005, 2008 and 2011, the session chairs of 2006, 2007 and 2010, and the full first names of some authors.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  in the list “Show”.

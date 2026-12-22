@@ -1,0 +1,86 @@
+# One row per programme item of SDD. Read by tools/import_items.py. edition: the year (2015b = the second edition of 2015).
+edition	kind	title	people	source
+2006	session	Experience & Opinion		https://ieee-tttc.org/ebshistory/2006/2006-09-25%20SDD06%20CfP.html
+2006	invited	Embedded Instruments: What they really look like	Jeff Rearick#50/4113	https://ieee-tttc.org/ebshistory/2006/2006-09-25%20SDD06%20CfP.html
+2006	invited	Debug & Diagnosis and DFM: Mutual Dependencies	Davide Appello#67/1250	https://ieee-tttc.org/ebshistory/2006/2006-09-25%20SDD06%20CfP.html
+2006	invited	Tough debug & fix	B. Cory#	https://ieee-tttc.org/ebshistory/2006/2006-09-25%20SDD06%20CfP.html
+2006	invited	Experience & Opinion	Bill Eklow#e/BillEklow	https://ieee-tttc.org/ebshistory/2006/2006-09-25%20SDD06%20CfP.html
+2006	panel	Failure Analysis: What really changed from .18um down to 65nm?	Teresa McLaurin [moderator]#04/6341;Al Crouch#52/5539	https://ieee-tttc.org/ebshistory/2006/2006-09-25%20SDD06%20CfP.html
+2006	paper	Debug Related Standards: What's up and What's Next	Neal Stollon#88/6171	https://ieee-tttc.org/ebshistory/2006/2006-09-25%20SDD06%20CfP.html
+2006	paper	FPGA distributed memory to accelerate advanced process yield learning	J. Fan#	https://ieee-tttc.org/ebshistory/2006/2006-09-25%20SDD06%20CfP.html
+2006	paper	Behavioral Diagnosis of TDF/IRF defects for Test Learning	Chris Schuermyer#63/3442;Brady Benware#36/3310;Manish Sharma#82/6388;Wu-Tung Cheng#23/466;Nagesh Tamarapalli#93/3933;H. Rahmanian#	https://ieee-tttc.org/ebshistory/2006/2006-09-25%20SDD06%20CfP.html
+2006	invited	Design for Debug	Miron Abramovici#76/5323	https://ieee-tttc.org/ebshistory/2006/2006-09-25%20SDD06%20CfP.html
+2006	invited	Analog turn-on	Mohamed Hafed#53/3994	https://ieee-tttc.org/ebshistory/2006/2006-09-25%20SDD06%20CfP.html
+2006	paper	Serial Wire Debug & the CoreSight Debug and Trace Architecture	Peter Harrod#79/1831;E. Ashfield#;I. Field#;S. Houlihane#;W. Orme#;S. Woodhouse#	https://ieee-tttc.org/ebshistory/2006/2006-09-25%20SDD06%20CfP.html
+2006	paper	Dramatic Reduction in Optical Probing Time Via Test-Loop Compaction of ATPG Generated Test Loops	R. Wampler#;P.-K. Ong#;R. Billings#;D. Meehl#;G. Woods#;Steven Kasapi#97/3622	https://ieee-tttc.org/ebshistory/2006/2006-09-25%20SDD06%20CfP.html
+2006	paper	Yield Improvement with Compressed Patterns Diagnosis	I. Ahmed#;J. Bartsch#;S. Sharma#;Yu Huang#39/6301-5;Wu-Tung Cheng#23/466;Wu Yang#56/2037;Nagesh Tamarapalli#93/3933	https://ieee-tttc.org/ebshistory/2006/2006-09-25%20SDD06%20CfP.html
+2006	paper	E-star: A new statistical algorithm to enhance volume diagnostic effectiveness and accuracy	D. Chieppi#;Giuseppe De Nicolao#96/6661;P. Amato#;Davide Appello#67/1250;Katia Giarda#60/186	https://ieee-tttc.org/ebshistory/2006/2006-09-25%20SDD06%20CfP.html
+2006	panel	Needs from different products & job functions	Erik Jan Marinissen [moderator]#11/4438;Hemang Dave#;Bart Vermeulen#07/5272;Dan Gaudreau#;Doug Josephson#31/5680	https://ieee-tttc.org/ebshistory/2006/2006-09-25%20SDD06%20CfP.html
+2007	session	Opening Session		https://www.ieee-tttc.org/ebshistory/2007/2007-05-01%20SDD%20CfPp.html
+2007	keynote	Keynote (title not known)	Rolf Kuehnis#	https://www.ieee-tttc.org/ebshistory/2007/2007-05-01%20SDD%20CfPp.html
+2007	session	Microprocessor Debug and Fault Diagnosis		https://www.ieee-tttc.org/ebshistory/2007/2007-05-01%20SDD%20CfPp.html
+2007	paper	Hybrid Debug Technique for BIST Debug of Embedded SRAM in Café Microprocessor	Rajesh Pendurkar#02/6944	https://www.ieee-tttc.org/ebshistory/2007/2007-05-01%20SDD%20CfPp.html
+2007	paper	Layout and Implementation Advancements of Design for Debug Features on Next Generation Microprocessors	John Giacobbe#127/9032;Richard H. Livengood#18/4192;Scot Zickel#;Paul Hotchkiss#	https://www.ieee-tttc.org/ebshistory/2007/2007-05-01%20SDD%20CfPp.html
+2007	paper	Fault Diagnosis using Quantified Boolean Formulas	Hratch Mangassarian#84/5252;Andreas G. Veneris#v/AndreasGVeneris;Marco Benedetti#59/4578	https://www.ieee-tttc.org/ebshistory/2007/2007-05-01%20SDD%20CfPp.html
+2007	session	System-level Debug		https://www.ieee-tttc.org/ebshistory/2007/2007-05-01%20SDD%20CfPp.html
+2007	paper	Scan Chain Based Functional Debugging	Jouni Riihimäki#11/6155;Pasi Kolinummi#70/5124;Mika Koikkalainen#;Jouko Skog#	https://www.ieee-tttc.org/ebshistory/2007/2007-05-01%20SDD%20CfPp.html
+2007	paper	A new Debug Methodology for Efficient Use of Resources offered by Complex On-Chip Debug Solutions	Josef Schicker#;Christian Lipsky#;Jens Braunes#60/4229;Stefan Weisse#189/7090	https://www.ieee-tttc.org/ebshistory/2007/2007-05-01%20SDD%20CfPp.html
+2007	paper	A Run-time Memory Protection Approach for Multitasking Systems	G. N. Gopakumar#;Bart Vermeulen#07/5272	https://www.ieee-tttc.org/ebshistory/2007/2007-05-01%20SDD%20CfPp.html
+2007	talk	Highlights of the Debug Standardization Workshop at DATE 2007	Adam Morawiec#54/301	https://www.ieee-tttc.org/ebshistory/2007/2007-05-01%20SDD%20CfPp.html
+2007	panel	Fostering collaboration between the industry, tool vendors, and academia	Wu-Tung Cheng#23/466;Mike Genden#24/51;Yu-Chin Hsu#97/2909;Matteo Sonza Reorda#r/MatteoSonzaReorda;Hans-Joachim Wunderlich#02/1297	https://www.ieee-tttc.org/ebshistory/2007/2007-05-01%20SDD%20CfPp.html
+2007	session	Process Debug		https://www.ieee-tttc.org/ebshistory/2007/2007-05-01%20SDD%20CfPp.html
+2007	paper	Design marginalities: Increasing focus of first-silicon validation, debug, and diagnosis	Sandeep K. Gupta#g/SandeepKGupta	https://www.ieee-tttc.org/ebshistory/2007/2007-05-01%20SDD%20CfPp.html
+2007	paper	Circuit Edit continues to provide increased value in post-silicon debug at each process node	Siegfried Pauthner#73/10862;André Kabakow#319/8245;Donato Di Donato#;Tahir Malik#34/8459;Didier Renard#99/5965	https://www.ieee-tttc.org/ebshistory/2007/2007-05-01%20SDD%20CfPp.html
+2007	paper	New Circuit Edit and Probing Options directly to FET Device on Ultra Thin Silicon Backside processed by Focused Ion Beam	Rudolf Schlangen#25/536;Uwe Kerst#01/1343;Christian Boit#69/2567	https://www.ieee-tttc.org/ebshistory/2007/2007-05-01%20SDD%20CfPp.html
+2007	paper	Dynamic Optical Circuit Analysis for IC Design Debug	Félix Beaudoin#88/5019;Jean-Philippe Roux#;Kevin Sanchez#25/6331;Philippe Perdu#59/3450	https://www.ieee-tttc.org/ebshistory/2007/2007-05-01%20SDD%20CfPp.html
+2007	session	Special Session on FPGAs and Debug		https://www.ieee-tttc.org/ebshistory/2007/2007-05-01%20SDD%20CfPp.html
+2007	paper	We're on the board... what now? Solving the Visibility issue in FPGA Prototyping	Mario Larouche#198/0923;Doug Amos#71/4731	https://www.ieee-tttc.org/ebshistory/2007/2007-05-01%20SDD%20CfPp.html
+2007	paper	Programmable Logic Core Based Post-Silicon Debug For SoCs	Bradley R. Quinton#89/6949;Steven J. E. Wilton#w/StevenJEWilton	https://www.ieee-tttc.org/ebshistory/2007/2007-05-01%20SDD%20CfPp.html
+2007	paper	Exploring Infrastructure IPs to Enhance Configurable Logic Reliability	Lorenzo Calì#204/7123;Stefania Stucchi#;Marco Scipioni#315/9234;Stefano Pucillo#22/10282	https://www.ieee-tttc.org/ebshistory/2007/2007-05-01%20SDD%20CfPp.html
+2010	paper	Building a Bridge: From Pre-Silicon Verification to Post-Silicon Validation	Amir Nahir#99/705;Allon Adir#63/3979;Charles Meissner#19/9516;Gil Shurek#36/6953	https://past.date-conference.com/date10/content/w4-sdd-silicon-debug-and-diagnosis
+2010	paper	Post-Silicon Debug of Complex Multi Clock and Power Domain SoCs	Bradley R. Quinton#89/6949;Andrew M. Hughes#;Steven J. E. Wilton#w/StevenJEWilton	https://past.date-conference.com/date10/content/w4-sdd-silicon-debug-and-diagnosis
+2010	paper	Guaranteeing Coverage in Post-silicon Validation	Amir Nahir#99/705;Allon Adir#63/3979;Avi Ziv#18/4730;Charles Meissner#19/9516;John Schumann#34/4242	https://past.date-conference.com/date10/content/w4-sdd-silicon-debug-and-diagnosis
+2010	paper	JTAG-Based Data Collection	John Potter#08/6873	https://past.date-conference.com/date10/content/w4-sdd-silicon-debug-and-diagnosis
+2010	paper	Automated Silicon Debug Analysis Techniques for a Hardware Data Acquisition Environment	Yu-Shen Yang#79/5528;Brian Keng#35/1878;Andreas G. Veneris#v/AndreasGVeneris;Nicola Nicolici#20/5950;Hratch Mangassarian#84/5252	https://past.date-conference.com/date10/content/w4-sdd-silicon-debug-and-diagnosis
+2010	paper	Efficient Methods for Debug of ATPG Scan Chain Failures on ATE	Ernst Aderholz#84/10852	https://past.date-conference.com/date10/content/w4-sdd-silicon-debug-and-diagnosis
+2010	paper	A Cumulative Memory Failure Bitmap Display & Analysis SW Tool	Paolo Bernardi#61/78-2;Alessandro Panariti#55/11199;Matteo Sonza Reorda#r/MatteoSonzaReorda;Tamas Kerekes#16/11198;Davide Appello#67/1250;Mario Barone#22/11197	https://past.date-conference.com/date10/content/w4-sdd-silicon-debug-and-diagnosis
+2010	paper	Debug Methodology, Part 1: Does One Size Fit All	Geir Eide#72/5365	https://past.date-conference.com/date10/content/w4-sdd-silicon-debug-and-diagnosis
+2010	paper	Debug Methodology, Part 2: Advances in ASIC Fault Isolation	Antonino Barna#;Andrea Bogliolo#;Carlo Caimi#256/7235;Alberto Pintus#	https://past.date-conference.com/date10/content/w4-sdd-silicon-debug-and-diagnosis
+2010	paper	Physical Fault Isolation on Large Designs using a Hybrid Logical-to-Physical Cross Mapping Solution	Cathy Kardach#42/10632;Hitesh Suri#;Puneet Gupta#;Tung Ton#82/8550	https://past.date-conference.com/date10/content/w4-sdd-silicon-debug-and-diagnosis
+2010	paper	Fault Localization on Scan Designs using Analog Simulation	Christian Burmer#00/6967;Andreas Altes#56/8531;Markus Gruetzner#;Thomas Schweinboeck#	https://past.date-conference.com/date10/content/w4-sdd-silicon-debug-and-diagnosis
+2010	paper	Local IC Speed Trimming, Nanoscale CE and Analysis Based upon a Coaxial Optical and Ion Beam Approach	Christian Boit#69/2567;Rudolf Schlangen#25/536;Uwe Kerst#01/1343;Ted R. Lundquist#26/4940	https://past.date-conference.com/date10/content/w4-sdd-silicon-debug-and-diagnosis
+2010	panel	Formalized Debug-Diagnosis versus Ad Hoc Methods	Al Crouch [moderator]#52/5539	https://past.date-conference.com/date10/content/w4-sdd-silicon-debug-and-diagnosis
+2012	session	Keynote and Invited Address		http://sdd.tttc-events.org/12/program.html
+2012	keynote	Post-Silicon Debug and Validation in the Billion Transistor SoC Era	Eric Rentschler#144/4825	http://sdd.tttc-events.org/12/program.html
+2012	invited	Improving Design, Manufacturing and Even Test through Test-Data Mining	Shawn Blanton#b/RDShawnBlanton	http://sdd.tttc-events.org/12/program.html
+2012	session	Bridging Pre- and Post-Silicon Validation	Eli Chiprout#31/3656	http://sdd.tttc-events.org/12/program.html
+2012	paper	Bridging Pre- and Post-Silicon Verification Through FPGA Prototyping and Embedded Instrumentation: Current Practices and Future Directions	Bradley R. Quinton#89/6949	http://sdd.tttc-events.org/12/program.html
+2012	panel	Coverage Metrics in Post-Silicon Validation	Robert C. Aitken#85/5197;Darrell Carder#94/10848;Chuck Fleckenstein#;Dennis Wittig#	http://sdd.tttc-events.org/12/program.html
+2012	session	Defect Diagnosis and Yield Learning	Bharath Seshadri#32/4863	http://sdd.tttc-events.org/12/program.html
+2012	paper	Overlaying Silicon Results with Design Profiling to Discover Systematic Yield Detractors	Shobhit Malik#142/3680;Thomas Herrmann#h/ThomasHerrmann;Sriram Madhavan#144/4581;Chris Schuermyer#63/3442;Geir Eide#72/5365	http://sdd.tttc-events.org/12/program.html
+2012	paper	Defect Localization Accuracy by Means of Effect-Cause Intra-Cell Diagnosis at Transistor Level	Zhenzhou Sun#130/7762;Alberto Bosio#62/1403;Luigi Dilillo#84/2681;Patrick Girard#48/6113-1;Aida Todri#03/5894;Arnaud Virazel#46/6853;Etienne Auvray#130/7692	http://sdd.tttc-events.org/12/program.html
+2012	paper	Coarse Set-Based Defect Diagnosis	Jason Doege#24/5614;Joshua Torrey#	http://sdd.tttc-events.org/12/program.html
+2012	paper	Systematic Open Via Diagnosis Based on Physical Features	Po-Juei Chen#95/7690;Chieh-Chih Che#157/3111;James C.-M. Li#332/5653	http://sdd.tttc-events.org/12/program.html
+2012	session	Digital and Analog Diagnosis and Validation	Davide Appello#67/1250	http://sdd.tttc-events.org/12/program.html
+2012	paper	Volume Diagnostics with Static Timing Analysis to Improve Yield on Transition Fault Test Patterns	Christophe Suzor#;Salvatore Talluto#72/6152;Nelly Feldman#	http://sdd.tttc-events.org/12/program.html
+2012	paper	Capturing Variability in Pre-Silicon Delay Models for Post-Silicon Tasks: Pin-to-Pin and Beyond	Prasanjeet Das#69/10695;Sandeep K. Gupta#g/SandeepKGupta	http://sdd.tttc-events.org/12/program.html
+2012	paper	Using Dynamic Laser Stimulation (DLS) to Accelerate Scan Chain Debug and Defect Localization	Izak Kapilevich#;Cathy Kardach#42/10632	http://sdd.tttc-events.org/12/program.html
+2012	paper	Signature Testing for Post Silicon Validation of RF/Analog Circuits	Abhijit Chatterjee#31/928;Sabyasachi Deyati#53/9611;Barry J. Muldrey#123/7039;Shyam Kumar Devarakond#16/7128;Aritra Banerjee#36/3263;Michael Giardino#131/7179	http://sdd.tttc-events.org/12/program.html
+2012	session	Design-for-Debug and Case Studies	Sandeep K. Gupta#g/SandeepKGupta	http://sdd.tttc-events.org/12/program.html
+2012	paper	Evolution of Graphics NorthBridge Test and Debug Architectures Across Four Generations of AMD Fusion APUs	Arie Margulis#93/10852;David Akselrod#73/10853;Mike Ricchetti#50/1634	http://sdd.tttc-events.org/12/program.html
+2012	paper	Physical Design for Debug - A Low Cost Method to Extend DFT	John Giacobbe#127/9032	http://sdd.tttc-events.org/12/program.html
+2012	paper	Recent Case-Studies of Debugging Power and Reset Related Failures	Nayana Prakash#208/8232;Sanjay Krishna#50/8984;Ranga Konduri#;Abhijeet Shrivastava#03/325;Srinivas Vooka#62/143;Venkatraman Ramakrishnan#;Srivaths Ravi#60/5388	http://sdd.tttc-events.org/12/program.html
+2012	session	Infrastructure Support for Debug and Validation	Paolo Bernardi#61/78-2	http://sdd.tttc-events.org/12/program.html
+2012	paper	System Level Instrumentation Using the Nexus 5001-2012 Specification	Neal Stollon#88/6171	http://sdd.tttc-events.org/12/program.html
+2012	paper	Towards Simulator-like Visibility in FPGAs	Eddie Hung#16/4125;Steven J. E. Wilton#w/StevenJEWilton	http://sdd.tttc-events.org/12/program.html
+2012	paper	Time to Market Reduction from Pre-/Post-Silicon Verification to Production on ATE	Atsuo Sawara#;Angarai Sivaram#	http://sdd.tttc-events.org/12/program.html
+2012	paper	An iJTAG based Solution for Testing And Debug of Embedded IP	Givargis Danialy#44/3205;Martin Keim#76/3262;Liyang Lai#96/1318	http://sdd.tttc-events.org/12/program.html
+2012	session	Posters		http://sdd.tttc-events.org/12/program.html
+2012	poster	Case Study of Silicon Debug and Design for Debug of a Complex System On Chip	Pranay Kotasthane#;Bipin Duggal#;Vivek Balram#;Guruprasad Poonja#;Nagasuma Shashidhara#	http://sdd.tttc-events.org/12/program.html
+2012	poster	Clean the Corners: Leveraging Pre-Silicon Verification Corner Cases to Post-Silicon Debug	Zelong Sun#130/1330;Qiang Xu#43/1230-1	http://sdd.tttc-events.org/12/program.html
+2012	poster	Hierarchical Multi-Agent Approach for DFx Logic Verification in APUs	Jose-Antonio Cruz-Pastora#;Francisco Duran-Urrea#;David Akselrod#73/10853	http://sdd.tttc-events.org/12/program.html
+2012	poster	Mutation Based Debugging Technique with Auto-Correction Mechanism for RTL Designs	Payman Behnam#137/8818;Bijan Alizadeh#69/5664;Zainalabedin Navabi#29/2510;Masahiro Fujita#56/1768-4	http://sdd.tttc-events.org/12/program.html
+2012	poster	A SBST Approach to Test Data Hazards Mechanisms in Pipelined Microprocessors	Paolo Bernardi#61/78-2;Ernesto Sanchez#s/ErnestoSanchez;Lyl M. Ciganda#43/9720;Matteo Sonza Reorda#r/MatteoSonzaReorda;Michelangelo Grosso#86/6280;Oscar Ballan#52/10053	http://sdd.tttc-events.org/12/program.html
+2012	poster	Reduced-Complexity Trojan Detection Method via Delay Measurements	Jianwei Zhang#144/1628;Byeongju Cha#31/11158;Sandeep K. Gupta#g/SandeepKGupta	http://sdd.tttc-events.org/12/program.html
+2012	poster	A Case Study on the Benefits of Functional Memory Access During ATE Test and Fault Isolation Techniques for Embedded SRAM	Corey Goodrich#17/10854	http://sdd.tttc-events.org/12/program.html
+2012	poster	Mutation Analysis with Coverage Discounting	Peter Lisherness#69/8314;Nicole Lesperance#96/8737;Tim Cheng#252/6945	http://sdd.tttc-events.org/12/program.html

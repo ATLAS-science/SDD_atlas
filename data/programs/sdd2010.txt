@@ -1,0 +1,17 @@
+# SDD 2010 (6th SDD), held with DATE 2010
+# source: https://past.date-conference.com/date10/content/w4-sdd-silicon-debug-and-diagnosis (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+Building a Bridge: From Pre-Silicon Verification to Post-Silicon Validation | Amir Nahir {Amir Nahir Dblpjjxhaf}; Allon Adir {Allon Adir Dblpgdxdjhj}; Charles Meissner {Charles Meissner Dblpbjxjfbg}; Gil Shurek {Gil Shurek Dblpdgxgjfd}
+Post-Silicon Debug of Complex Multi Clock and Power Domain SoCs | Bradley R. Quinton {Bradley R. Quinton Dblpijxgjej}; Andrew M. Hughes; Steven J. E. Wilton {Steven J. E. Wilton Dblpwxstevenjewilton}
+Guaranteeing Coverage in Post-silicon Validation | Amir Nahir {Amir Nahir Dblpjjxhaf}; Allon Adir {Allon Adir Dblpgdxdjhj}; Avi Ziv {Avi Ziv Dblpbixehda}; Charles Meissner {Charles Meissner Dblpbjxjfbg}; John Schumann {John Schumann Dblpdexecec}
+JTAG-Based Data Collection | John Potter {John Potter Dblpaixgihd}
+Automated Silicon Debug Analysis Techniques for a Hardware Data Acquisition Environment | Yu-Shen Yang {Yu-Shen Yang Dblphjxffci}; Brian Keng {Brian Keng Dblpdfxbihi}; Andreas G. Veneris {Andreas G. Veneris Dblpvxandreasgveneris}; Nicola Nicolici {Nicola Nicolici Dblpcaxfjfa}; Hratch Mangassarian {Hratch Mangassarian Dblpiexfcfc}
+Efficient Methods for Debug of ATPG Scan Chain Failures on ATE | Ernst Aderholz {Ernst Aderholz Dblpiexbaifc}
+A Cumulative Memory Failure Bitmap Display & Analysis SW Tool | Paolo Bernardi {Paolo Bernardi Dblpgbxhiyc}; Alessandro Panariti {Alessandro Panariti Dblpffxbbbjj}; Matteo Sonza Reorda {Matteo Sonza Reorda Dblprxmatteosonzareorda}; Tamas Kerekes {Tamas Kerekes Dblpbgxbbbji}; Davide Appello {Davide Appello Dblpghxbcfa}; Mario Barone {Mario Barone Dblpccxbbbjh}
+Debug Methodology, Part 1: Does One Size Fit All | Geir Eide {Geir Eide Dblphcxfdgf}
+Debug Methodology, Part 2: Advances in ASIC Fault Isolation | Antonino Barna; Andrea Bogliolo; Carlo Caimi {Carlo Caimi Dblpcfgxhcdf}; Alberto Pintus
+Physical Fault Isolation on Large Designs using a Hybrid Logical-to-Physical Cross Mapping Solution | Cathy Kardach {Cathy Kardach Dblpecxbagdc}; Hitesh Suri; Puneet Gupta; Tung Ton {Tung Ton Dblpicxiffa}
+Fault Localization on Scan Designs using Analog Simulation | Christian Burmer {Christian Burmer Dblpaaxgjgh}; Andreas Altes {Andreas Altes Dblpfgxifdb}; Markus Gruetzner; Thomas Schweinboeck
+Local IC Speed Trimming, Nanoscale CE and Analysis Based upon a Coaxial Optical and Ion Beam Approach | Christian Boit {Christian Boit Dblpgjxcfgh}; Rudolf Schlangen {Rudolf Schlangen Dblpcfxfdg}; Uwe Kerst {Uwe Kerst Dblpabxbded}; Ted R. Lundquist {Ted R. Lundquist Dblpcgxejea}
+@panel Formalized Debug-Diagnosis versus Ad Hoc Methods | Al Crouch {Al Crouch Dblpfcxffdj} [moderator]

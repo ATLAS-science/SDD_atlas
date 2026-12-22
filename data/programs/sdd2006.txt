@@ -1,0 +1,19 @@
+# SDD 2006 (3rd SDD), held with ITC 2006
+# source: https://ieee-tttc.org/ebshistory/2006/2006-09-25%20SDD06%20CfP.html (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@session Experience & Opinion | 
+@invited Embedded Instruments: What they really look like | Jeff Rearick {Jeff Rearick Dblpfaxebbd}
+@invited Debug & Diagnosis and DFM: Mutual Dependencies | Davide Appello {Davide Appello Dblpghxbcfa}
+@invited Tough debug & fix | B. Cory
+@invited Experience & Opinion | Bill Eklow {Bill Eklow Dblpexbilleklow}
+@panel Failure Analysis: What really changed from .18um down to 65nm? | Teresa McLaurin {Teresa McLaurin Dblpaexgdeb} [moderator]; Al Crouch {Al Crouch Dblpfcxffdj}
+Debug Related Standards: What's up and What's Next | Neal Stollon {Neal Stollon Dblpiixgbhb}
+FPGA distributed memory to accelerate advanced process yield learning | J. Fan
+Behavioral Diagnosis of TDF/IRF defects for Test Learning | Chris Schuermyer {Chris Schuermyer Dblpgdxdeec}; Brady Benware {Brady Benware Dblpdgxddba}; Manish Sharma {Manish Sharma Dblpicxgdii}; Wu-Tung Cheng {Wu-Tung Cheng Dblpcdxegg}; Nagesh Tamarapalli {Nagesh Tamarapalli Dblpjdxdjdd}; H. Rahmanian
+@invited Design for Debug | Miron Abramovici {Miron Abramovici Dblphgxfdcd}
+@invited Analog turn-on | Mohamed Hafed {Mohamed Hafed Dblpfdxdjje}
+Serial Wire Debug & the CoreSight Debug and Trace Architecture | Peter Harrod {Peter Harrod Dblphjxbidb}; E. Ashfield; I. Field; S. Houlihane; W. Orme; S. Woodhouse
+Dramatic Reduction in Optical Probing Time Via Test-Loop Compaction of ATPG Generated Test Loops | R. Wampler; P.-K. Ong; R. Billings; D. Meehl; G. Woods; Steven Kasapi {Steven Kasapi Dblpjhxdgcc}
+Yield Improvement with Compressed Patterns Diagnosis | I. Ahmed; J. Bartsch; S. Sharma; Yu Huang {Yu Huang Dblpdjxgdabyf}; Wu-Tung Cheng {Wu-Tung Cheng Dblpcdxegg}; Wu Yang {Wu Yang Dblpfgxcadh}; Nagesh Tamarapalli {Nagesh Tamarapalli Dblpjdxdjdd}
+E-star: A new statistical algorithm to enhance volume diagnostic effectiveness and accuracy | D. Chieppi; Giuseppe De Nicolao {Giuseppe De Nicolao Dblpjgxgggb}; P. Amato; Davide Appello {Davide Appello Dblpghxbcfa}; Katia Giarda {Katia Giarda Dblpgaxbig}
+@panel Needs from different products & job functions | Erik Jan Marinissen {Erik Jan Marinissen Dblpbbxeedi} [moderator]; Hemang Dave; Bart Vermeulen {Bart Vermeulen Dblpahxfchc}; Dan Gaudreau; Doug Josephson {Doug Josephson Dblpdbxfgia}

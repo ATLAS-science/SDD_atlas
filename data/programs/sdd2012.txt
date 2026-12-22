@@ -1,0 +1,37 @@
+# SDD 2012 (8th SDD), held with ITC 2012
+# source: http://sdd.tttc-events.org/12/program.html (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@session Keynote and Invited Address | 
+@keynote Post-Silicon Debug and Validation in the Billion Transistor SoC Era | Eric Rentschler {Eric Rentschler Dblpbeexeicf}
+@invited Improving Design, Manufacturing and Even Test through Test-Data Mining | Shawn Blanton {Shawn Blanton Dblpbxrdshawnblanton}
+@session Bridging Pre- and Post-Silicon Validation | Eli Chiprout {Eli Chiprout Dblpdbxdgfg}
+Bridging Pre- and Post-Silicon Verification Through FPGA Prototyping and Embedded Instrumentation: Current Practices and Future Directions | Bradley R. Quinton {Bradley R. Quinton Dblpijxgjej}
+@panel Coverage Metrics in Post-Silicon Validation | Robert C. Aitken {Robert C. Aitken Dblpifxfbjh}; Darrell Carder {Darrell Carder Dblpjexbaiei}; Chuck Fleckenstein; Dennis Wittig
+@session Defect Diagnosis and Yield Learning | Bharath Seshadri {Bharath Seshadri Dblpdcxeigd}
+Overlaying Silicon Results with Design Profiling to Discover Systematic Yield Detractors | Shobhit Malik {Shobhit Malik Dblpbecxdgia}; Thomas Herrmann {Thomas Herrmann Dblphxthomasherrmann}; Sriram Madhavan {Sriram Madhavan Dblpbeexefib}; Chris Schuermyer {Chris Schuermyer Dblpgdxdeec}; Geir Eide {Geir Eide Dblphcxfdgf}
+Defect Localization Accuracy by Means of Effect-Cause Intra-Cell Diagnosis at Transistor Level | Zhenzhou Sun {Zhenzhou Sun Dblpbdaxhhgc}; Alberto Bosio {Alberto Bosio Dblpgcxbead}; Luigi Dilillo {Luigi Dilillo Dblpiexcgib}; Patrick Girard {Patrick Girard Dblpeixgbbdyb}; Aida Todri {Aida Todri Dblpadxfije}; Arnaud Virazel {Arnaud Virazel Dblpegxgifd}; Etienne Auvray {Etienne Auvray Dblpbdaxhgjc}
+Coarse Set-Based Defect Diagnosis | Jason Doege {Jason Doege Dblpcexfgbe}; Joshua Torrey
+Systematic Open Via Diagnosis Based on Physical Features | Po-Juei Chen {Po-Juei Chen Dblpjfxhgja}; Chieh-Chih Che {Chieh-Chih Che Dblpbfhxdbbb}; James C.-M. Li {James C.-M. Li Dblpddcxfgfd}
+@session Digital and Analog Diagnosis and Validation | Davide Appello {Davide Appello Dblpghxbcfa}
+Volume Diagnostics with Static Timing Analysis to Improve Yield on Transition Fault Test Patterns | Christophe Suzor; Salvatore Talluto {Salvatore Talluto Dblphcxgbfc}; Nelly Feldman
+Capturing Variability in Pre-Silicon Delay Models for Post-Silicon Tasks: Pin-to-Pin and Beyond | Prasanjeet Das {Prasanjeet Das Dblpgjxbagjf}; Sandeep K. Gupta {Sandeep K. Gupta Dblpgxsandeepkgupta}
+Using Dynamic Laser Stimulation (DLS) to Accelerate Scan Chain Debug and Defect Localization | Izak Kapilevich; Cathy Kardach {Cathy Kardach Dblpecxbagdc}
+Signature Testing for Post Silicon Validation of RF/Analog Circuits | Abhijit Chatterjee {Abhijit Chatterjee Dblpdbxjci}; Sabyasachi Deyati {Sabyasachi Deyati Dblpfdxjgbb}; Barry J. Muldrey {Barry J. Muldrey Dblpbcdxhadj}; Shyam Kumar Devarakond {Shyam Kumar Devarakond Dblpbgxhbci}; Aritra Banerjee {Aritra Banerjee Dblpdgxdcgd}; Michael Giardino {Michael Giardino Dblpbdbxhbhj}
+@session Design-for-Debug and Case Studies | Sandeep K. Gupta {Sandeep K. Gupta Dblpgxsandeepkgupta}
+Evolution of Graphics NorthBridge Test and Debug Architectures Across Four Generations of AMD Fusion APUs | Arie Margulis {Arie Margulis Dblpjdxbaifc}; David Akselrod {David Akselrod Dblphdxbaifd}; Mike Ricchetti {Mike Ricchetti Dblpfaxbgde}
+Physical Design for Debug - A Low Cost Method to Extend DFT | John Giacobbe {John Giacobbe Dblpbchxjadc}
+Recent Case-Studies of Debugging Power and Reset Related Failures | Nayana Prakash {Nayana Prakash Dblpcaixicdc}; Sanjay Krishna {Sanjay Krishna Dblpfaxijie}; Ranga Konduri; Abhijeet Shrivastava {Abhijeet Shrivastava Dblpadxdcf}; Srinivas Vooka {Srinivas Vooka Dblpgcxbed}; Venkatraman Ramakrishnan; Srivaths Ravi {Srivaths Ravi Dblpgaxfdii}
+@session Infrastructure Support for Debug and Validation | Paolo Bernardi {Paolo Bernardi Dblpgbxhiyc}
+System Level Instrumentation Using the Nexus 5001-2012 Specification | Neal Stollon {Neal Stollon Dblpiixgbhb}
+Towards Simulator-like Visibility in FPGAs | Eddie Hung {Eddie Hung Dblpbgxebcf}; Steven J. E. Wilton {Steven J. E. Wilton Dblpwxstevenjewilton}
+Time to Market Reduction from Pre-/Post-Silicon Verification to Production on ATE | Atsuo Sawara; Angarai Sivaram
+An iJTAG based Solution for Testing And Debug of Embedded IP | Givargis Danialy {Givargis Danialy Dblpeexdcaf}; Martin Keim {Martin Keim Dblphgxdcgc}; Liyang Lai {Liyang Lai Dblpjgxbdbi}
+@session Posters | 
+@poster Case Study of Silicon Debug and Design for Debug of a Complex System On Chip | Pranay Kotasthane; Bipin Duggal; Vivek Balram; Guruprasad Poonja; Nagasuma Shashidhara
+@poster Clean the Corners: Leveraging Pre-Silicon Verification Corner Cases to Post-Silicon Debug | Zelong Sun {Zelong Sun Dblpbdaxbdda}; Qiang Xu {Qiang Xu Dblpedxbcdayb}
+@poster Hierarchical Multi-Agent Approach for DFx Logic Verification in APUs | Jose-Antonio Cruz-Pastora; Francisco Duran-Urrea; David Akselrod {David Akselrod Dblphdxbaifd}
+@poster Mutation Based Debugging Technique with Auto-Correction Mechanism for RTL Designs | Payman Behnam {Payman Behnam Dblpbdhxiibi}; Bijan Alizadeh {Bijan Alizadeh Dblpgjxfgge}; Zainalabedin Navabi {Zainalabedin Navabi Dblpcjxcfba}; Masahiro Fujita {Masahiro Fujita Dblpfgxbhgiye}
+@poster A SBST Approach to Test Data Hazards Mechanisms in Pipelined Microprocessors | Paolo Bernardi {Paolo Bernardi Dblpgbxhiyc}; Ernesto Sanchez {Ernesto Sanchez Dblpsxernestosanchez}; Lyl M. Ciganda {Lyl M. Ciganda Dblpedxjhca}; Matteo Sonza Reorda {Matteo Sonza Reorda Dblprxmatteosonzareorda}; Michelangelo Grosso {Michelangelo Grosso Dblpigxgcia}; Oscar Ballan {Oscar Ballan Dblpfcxbaafd}
+@poster Reduced-Complexity Trojan Detection Method via Delay Measurements | Jianwei Zhang {Jianwei Zhang Dblpbeexbgci}; Byeongju Cha {Byeongju Cha Dblpdbxbbbfi}; Sandeep K. Gupta {Sandeep K. Gupta Dblpgxsandeepkgupta}
+@poster A Case Study on the Benefits of Functional Memory Access During ATE Test and Fault Isolation Techniques for Embedded SRAM | Corey Goodrich {Corey Goodrich Dblpbhxbaife}
+@poster Mutation Analysis with Coverage Discounting | Peter Lisherness {Peter Lisherness Dblpgjxidbe}; Nicole Lesperance {Nicole Lesperance Dblpjgxihdh}; Tim Cheng {Tim Cheng Dblpcfcxgjef}

@@ -1,0 +1,85 @@
+edition,year,kind,title,people,session,track,programme
+3,2006,session,Experience & Opinion,,,,sdd2006.txt
+3,2006,invited,Embedded Instruments: What they really look like,Jeff Rearick,Experience & Opinion,,sdd2006.txt
+3,2006,invited,Debug & Diagnosis and DFM: Mutual Dependencies,Davide Appello,Experience & Opinion,,sdd2006.txt
+3,2006,invited,Tough debug & fix,B. Cory,Experience & Opinion,,sdd2006.txt
+3,2006,invited,Experience & Opinion,Bill Eklow,Experience & Opinion,,sdd2006.txt
+3,2006,panel,Failure Analysis: What really changed from .18um down to 65nm?,Teresa McLaurin (moderator); Al Crouch,Experience & Opinion,,sdd2006.txt
+3,2006,paper,Debug Related Standards: What's up and What's Next,Neal Stollon,Experience & Opinion,,sdd2006.txt
+3,2006,paper,FPGA distributed memory to accelerate advanced process yield learning,J. Fan,Experience & Opinion,,sdd2006.txt
+3,2006,paper,Behavioral Diagnosis of TDF/IRF defects for Test Learning,Chris Schuermyer; Brady Benware; Manish Sharma; Wu-Tung Cheng; Nagesh Tamarapalli; H. Rahmanian,Experience & Opinion,,sdd2006.txt
+3,2006,invited,Design for Debug,Miron Abramovici,Experience & Opinion,,sdd2006.txt
+3,2006,invited,Analog turn-on,Mohamed Hafed,Experience & Opinion,,sdd2006.txt
+3,2006,paper,Serial Wire Debug & the CoreSight Debug and Trace Architecture,Peter Harrod; E. Ashfield; I. Field; S. Houlihane; W. Orme; S. Woodhouse,Experience & Opinion,,sdd2006.txt
+3,2006,paper,Dramatic Reduction in Optical Probing Time Via Test-Loop Compaction of ATPG Generated Test Loops,R. Wampler; P.-K. Ong; R. Billings; D. Meehl; G. Woods; Steven Kasapi,Experience & Opinion,,sdd2006.txt
+3,2006,paper,Yield Improvement with Compressed Patterns Diagnosis,I. Ahmed; J. Bartsch; S. Sharma; Yu Huang; Wu-Tung Cheng; Wu Yang; Nagesh Tamarapalli,Experience & Opinion,,sdd2006.txt
+3,2006,paper,E-star: A new statistical algorithm to enhance volume diagnostic effectiveness and accuracy,D. Chieppi; Giuseppe De Nicolao; P. Amato; Davide Appello; Katia Giarda,Experience & Opinion,,sdd2006.txt
+3,2006,panel,Needs from different products & job functions,Erik Jan Marinissen (moderator); Hemang Dave; Bart Vermeulen; Dan Gaudreau; Doug Josephson,Experience & Opinion,,sdd2006.txt
+4,2007,session,Opening Session,,,,sdd2007.txt
+4,2007,keynote,Keynote (title not known),Rolf Kuehnis,Opening Session,,sdd2007.txt
+4,2007,session,Microprocessor Debug and Fault Diagnosis,,,,sdd2007.txt
+4,2007,paper,Hybrid Debug Technique for BIST Debug of Embedded SRAM in Café Microprocessor,Rajesh Pendurkar,Microprocessor Debug and Fault Diagnosis,,sdd2007.txt
+4,2007,paper,Layout and Implementation Advancements of Design for Debug Features on Next Generation Microprocessors,John Giacobbe; Richard H. Livengood; Scot Zickel; Paul Hotchkiss,Microprocessor Debug and Fault Diagnosis,,sdd2007.txt
+4,2007,paper,Fault Diagnosis using Quantified Boolean Formulas,Hratch Mangassarian; Andreas G. Veneris; Marco Benedetti,Microprocessor Debug and Fault Diagnosis,,sdd2007.txt
+4,2007,session,System-level Debug,,,,sdd2007.txt
+4,2007,paper,Scan Chain Based Functional Debugging,Jouni Riihimäki; Pasi Kolinummi; Mika Koikkalainen; Jouko Skog,System-level Debug,,sdd2007.txt
+4,2007,paper,A new Debug Methodology for Efficient Use of Resources offered by Complex On-Chip Debug Solutions,Josef Schicker; Christian Lipsky; Jens Braunes; Stefan Weisse,System-level Debug,,sdd2007.txt
+4,2007,paper,A Run-time Memory Protection Approach for Multitasking Systems,G. N. Gopakumar; Bart Vermeulen,System-level Debug,,sdd2007.txt
+4,2007,talk,Highlights of the Debug Standardization Workshop at DATE 2007,Adam Morawiec,System-level Debug,,sdd2007.txt
+4,2007,panel,"Fostering collaboration between the industry, tool vendors, and academia",Wu-Tung Cheng; Mike Genden; Yu-Chin Hsu; Matteo Sonza Reorda; Hans-Joachim Wunderlich,System-level Debug,,sdd2007.txt
+4,2007,session,Process Debug,,,,sdd2007.txt
+4,2007,paper,"Design marginalities: Increasing focus of first-silicon validation, debug, and diagnosis",Sandeep K. Gupta,Process Debug,,sdd2007.txt
+4,2007,paper,Circuit Edit continues to provide increased value in post-silicon debug at each process node,Siegfried Pauthner; André Kabakow; Donato Di Donato; Tahir Malik; Didier Renard,Process Debug,,sdd2007.txt
+4,2007,paper,New Circuit Edit and Probing Options directly to FET Device on Ultra Thin Silicon Backside processed by Focused Ion Beam,Rudolf Schlangen; Uwe Kerst; Christian Boit,Process Debug,,sdd2007.txt
+4,2007,paper,Dynamic Optical Circuit Analysis for IC Design Debug,Félix Beaudoin; Jean-Philippe Roux; Kevin Sanchez; Philippe Perdu,Process Debug,,sdd2007.txt
+4,2007,session,Special Session on FPGAs and Debug,,,,sdd2007.txt
+4,2007,paper,We're on the board... what now? Solving the Visibility issue in FPGA Prototyping,Mario Larouche; Doug Amos,Special Session on FPGAs and Debug,,sdd2007.txt
+4,2007,paper,Programmable Logic Core Based Post-Silicon Debug For SoCs,Bradley R. Quinton; Steven J. E. Wilton,Special Session on FPGAs and Debug,,sdd2007.txt
+4,2007,paper,Exploring Infrastructure IPs to Enhance Configurable Logic Reliability,Lorenzo Calì; Stefania Stucchi; Marco Scipioni; Stefano Pucillo,Special Session on FPGAs and Debug,,sdd2007.txt
+6,2010,paper,Building a Bridge: From Pre-Silicon Verification to Post-Silicon Validation,Amir Nahir; Allon Adir; Charles Meissner; Gil Shurek,,,sdd2010.txt
+6,2010,paper,Post-Silicon Debug of Complex Multi Clock and Power Domain SoCs,Bradley R. Quinton; Andrew M. Hughes; Steven J. E. Wilton,,,sdd2010.txt
+6,2010,paper,Guaranteeing Coverage in Post-silicon Validation,Amir Nahir; Allon Adir; Avi Ziv; Charles Meissner; John Schumann,,,sdd2010.txt
+6,2010,paper,JTAG-Based Data Collection,John Potter,,,sdd2010.txt
+6,2010,paper,Automated Silicon Debug Analysis Techniques for a Hardware Data Acquisition Environment,Yu-Shen Yang; Brian Keng; Andreas G. Veneris; Nicola Nicolici; Hratch Mangassarian,,,sdd2010.txt
+6,2010,paper,Efficient Methods for Debug of ATPG Scan Chain Failures on ATE,Ernst Aderholz,,,sdd2010.txt
+6,2010,paper,A Cumulative Memory Failure Bitmap Display & Analysis SW Tool,Paolo Bernardi; Alessandro Panariti; Matteo Sonza Reorda; Tamas Kerekes; Davide Appello; Mario Barone,,,sdd2010.txt
+6,2010,paper,"Debug Methodology, Part 1: Does One Size Fit All",Geir Eide,,,sdd2010.txt
+6,2010,paper,"Debug Methodology, Part 2: Advances in ASIC Fault Isolation",Antonino Barna; Andrea Bogliolo; Carlo Caimi; Alberto Pintus,,,sdd2010.txt
+6,2010,paper,Physical Fault Isolation on Large Designs using a Hybrid Logical-to-Physical Cross Mapping Solution,Cathy Kardach; Hitesh Suri; Puneet Gupta; Tung Ton,,,sdd2010.txt
+6,2010,paper,Fault Localization on Scan Designs using Analog Simulation,Christian Burmer; Andreas Altes; Markus Gruetzner; Thomas Schweinboeck,,,sdd2010.txt
+6,2010,paper,"Local IC Speed Trimming, Nanoscale CE and Analysis Based upon a Coaxial Optical and Ion Beam Approach",Christian Boit; Rudolf Schlangen; Uwe Kerst; Ted R. Lundquist,,,sdd2010.txt
+6,2010,panel,Formalized Debug-Diagnosis versus Ad Hoc Methods,Al Crouch (moderator),,,sdd2010.txt
+8,2012,session,Keynote and Invited Address,,,,sdd2012.txt
+8,2012,keynote,Post-Silicon Debug and Validation in the Billion Transistor SoC Era,Eric Rentschler,Keynote and Invited Address,,sdd2012.txt
+8,2012,invited,"Improving Design, Manufacturing and Even Test through Test-Data Mining",Shawn Blanton,Keynote and Invited Address,,sdd2012.txt
+8,2012,session,Bridging Pre- and Post-Silicon Validation,Eli Chiprout,,,sdd2012.txt
+8,2012,paper,Bridging Pre- and Post-Silicon Verification Through FPGA Prototyping and Embedded Instrumentation: Current Practices and Future Directions,Bradley R. Quinton,Bridging Pre- and Post-Silicon Validation,,sdd2012.txt
+8,2012,panel,Coverage Metrics in Post-Silicon Validation,Robert C. Aitken; Darrell Carder; Chuck Fleckenstein; Dennis Wittig,Bridging Pre- and Post-Silicon Validation,,sdd2012.txt
+8,2012,session,Defect Diagnosis and Yield Learning,Bharath Seshadri,,,sdd2012.txt
+8,2012,paper,Overlaying Silicon Results with Design Profiling to Discover Systematic Yield Detractors,Shobhit Malik; Thomas Herrmann; Sriram Madhavan; Chris Schuermyer; Geir Eide,Defect Diagnosis and Yield Learning,,sdd2012.txt
+8,2012,paper,Defect Localization Accuracy by Means of Effect-Cause Intra-Cell Diagnosis at Transistor Level,Zhenzhou Sun; Alberto Bosio; Luigi Dilillo; Patrick Girard; Aida Todri; Arnaud Virazel; Etienne Auvray,Defect Diagnosis and Yield Learning,,sdd2012.txt
+8,2012,paper,Coarse Set-Based Defect Diagnosis,Jason Doege; Joshua Torrey,Defect Diagnosis and Yield Learning,,sdd2012.txt
+8,2012,paper,Systematic Open Via Diagnosis Based on Physical Features,Po-Juei Chen; Chieh-Chih Che; James C.-M. Li,Defect Diagnosis and Yield Learning,,sdd2012.txt
+8,2012,session,Digital and Analog Diagnosis and Validation,Davide Appello,,,sdd2012.txt
+8,2012,paper,Volume Diagnostics with Static Timing Analysis to Improve Yield on Transition Fault Test Patterns,Christophe Suzor; Salvatore Talluto; Nelly Feldman,Digital and Analog Diagnosis and Validation,,sdd2012.txt
+8,2012,paper,Capturing Variability in Pre-Silicon Delay Models for Post-Silicon Tasks: Pin-to-Pin and Beyond,Prasanjeet Das; Sandeep K. Gupta,Digital and Analog Diagnosis and Validation,,sdd2012.txt
+8,2012,paper,Using Dynamic Laser Stimulation (DLS) to Accelerate Scan Chain Debug and Defect Localization,Izak Kapilevich; Cathy Kardach,Digital and Analog Diagnosis and Validation,,sdd2012.txt
+8,2012,paper,Signature Testing for Post Silicon Validation of RF/Analog Circuits,Abhijit Chatterjee; Sabyasachi Deyati; Barry J. Muldrey; Shyam Kumar Devarakond; Aritra Banerjee; Michael Giardino,Digital and Analog Diagnosis and Validation,,sdd2012.txt
+8,2012,session,Design-for-Debug and Case Studies,Sandeep K. Gupta,,,sdd2012.txt
+8,2012,paper,Evolution of Graphics NorthBridge Test and Debug Architectures Across Four Generations of AMD Fusion APUs,Arie Margulis; David Akselrod; Mike Ricchetti,Design-for-Debug and Case Studies,,sdd2012.txt
+8,2012,paper,Physical Design for Debug - A Low Cost Method to Extend DFT,John Giacobbe,Design-for-Debug and Case Studies,,sdd2012.txt
+8,2012,paper,Recent Case-Studies of Debugging Power and Reset Related Failures,Nayana Prakash; Sanjay Krishna; Ranga Konduri; Abhijeet Shrivastava; Srinivas Vooka; Venkatraman Ramakrishnan; Srivaths Ravi,Design-for-Debug and Case Studies,,sdd2012.txt
+8,2012,session,Infrastructure Support for Debug and Validation,Paolo Bernardi,,,sdd2012.txt
+8,2012,paper,System Level Instrumentation Using the Nexus 5001-2012 Specification,Neal Stollon,Infrastructure Support for Debug and Validation,,sdd2012.txt
+8,2012,paper,Towards Simulator-like Visibility in FPGAs,Eddie Hung; Steven J. E. Wilton,Infrastructure Support for Debug and Validation,,sdd2012.txt
+8,2012,paper,Time to Market Reduction from Pre-/Post-Silicon Verification to Production on ATE,Atsuo Sawara; Angarai Sivaram,Infrastructure Support for Debug and Validation,,sdd2012.txt
+8,2012,paper,An iJTAG based Solution for Testing And Debug of Embedded IP,Givargis Danialy; Martin Keim; Liyang Lai,Infrastructure Support for Debug and Validation,,sdd2012.txt
+8,2012,session,Posters,,,,sdd2012.txt
+8,2012,poster,Case Study of Silicon Debug and Design for Debug of a Complex System On Chip,Pranay Kotasthane; Bipin Duggal; Vivek Balram; Guruprasad Poonja; Nagasuma Shashidhara,Posters,,sdd2012.txt
+8,2012,poster,Clean the Corners: Leveraging Pre-Silicon Verification Corner Cases to Post-Silicon Debug,Zelong Sun; Qiang Xu,Posters,,sdd2012.txt
+8,2012,poster,Hierarchical Multi-Agent Approach for DFx Logic Verification in APUs,Jose-Antonio Cruz-Pastora; Francisco Duran-Urrea; David Akselrod,Posters,,sdd2012.txt
+8,2012,poster,Mutation Based Debugging Technique with Auto-Correction Mechanism for RTL Designs,Payman Behnam; Bijan Alizadeh; Zainalabedin Navabi; Masahiro Fujita,Posters,,sdd2012.txt
+8,2012,poster,A SBST Approach to Test Data Hazards Mechanisms in Pipelined Microprocessors,Paolo Bernardi; Ernesto Sanchez; Lyl M. Ciganda; Matteo Sonza Reorda; Michelangelo Grosso; Oscar Ballan,Posters,,sdd2012.txt
+8,2012,poster,Reduced-Complexity Trojan Detection Method via Delay Measurements,Jianwei Zhang; Byeongju Cha; Sandeep K. Gupta,Posters,,sdd2012.txt
+8,2012,poster,A Case Study on the Benefits of Functional Memory Access During ATE Test and Fault Isolation Techniques for Embedded SRAM,Corey Goodrich,Posters,,sdd2012.txt
+8,2012,poster,Mutation Analysis with Coverage Discounting,Peter Lisherness; Nicole Lesperance; Tim Cheng,Posters,,sdd2012.txt

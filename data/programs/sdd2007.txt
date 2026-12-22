@@ -1,0 +1,24 @@
+# SDD 2007 (4th SDD), held with ETS 2007
+# source: https://www.ieee-tttc.org/ebshistory/2007/2007-05-01%20SDD%20CfPp.html (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@session Opening Session | 
+@keynote Keynote (title not known) | Rolf Kuehnis
+@session Microprocessor Debug and Fault Diagnosis | 
+Hybrid Debug Technique for BIST Debug of Embedded SRAM in Café Microprocessor | Rajesh Pendurkar {Rajesh Pendurkar Dblpacxgjee}
+Layout and Implementation Advancements of Design for Debug Features on Next Generation Microprocessors | John Giacobbe {John Giacobbe Dblpbchxjadc}; Richard H. Livengood {Richard H. Livengood Dblpbixebjc}; Scot Zickel; Paul Hotchkiss
+Fault Diagnosis using Quantified Boolean Formulas | Hratch Mangassarian {Hratch Mangassarian Dblpiexfcfc}; Andreas G. Veneris {Andreas G. Veneris Dblpvxandreasgveneris}; Marco Benedetti {Marco Benedetti Dblpfjxefhi}
+@session System-level Debug | 
+Scan Chain Based Functional Debugging | Jouni Riihimäki {Jouni Riihimäki Dblpbbxgbff}; Pasi Kolinummi {Pasi Kolinummi Dblphaxfbce}; Mika Koikkalainen; Jouko Skog
+A new Debug Methodology for Efficient Use of Resources offered by Complex On-Chip Debug Solutions | Josef Schicker; Christian Lipsky; Jens Braunes {Jens Braunes Dblpgaxeccj}; Stefan Weisse {Stefan Weisse Dblpbijxhaja}
+A Run-time Memory Protection Approach for Multitasking Systems | G. N. Gopakumar; Bart Vermeulen {Bart Vermeulen Dblpahxfchc}
+@talk Highlights of the Debug Standardization Workshop at DATE 2007 | Adam Morawiec {Adam Morawiec Dblpfexdab}
+@panel Fostering collaboration between the industry, tool vendors, and academia | Wu-Tung Cheng {Wu-Tung Cheng Dblpcdxegg}; Mike Genden {Mike Genden Dblpcexfb}; Yu-Chin Hsu {Yu-Chin Hsu Dblpjhxcjaj}; Matteo Sonza Reorda {Matteo Sonza Reorda Dblprxmatteosonzareorda}; Hans-Joachim Wunderlich {Hans-Joachim Wunderlich Dblpacxbcjh}
+@session Process Debug | 
+Design marginalities: Increasing focus of first-silicon validation, debug, and diagnosis | Sandeep K. Gupta {Sandeep K. Gupta Dblpgxsandeepkgupta}
+Circuit Edit continues to provide increased value in post-silicon debug at each process node | Siegfried Pauthner {Siegfried Pauthner Dblphdxbaigc}; André Kabakow {André Kabakow Dblpdbjxicef}; Donato Di Donato; Tahir Malik {Tahir Malik Dblpdexiefj}; Didier Renard {Didier Renard Dblpjjxfjgf}
+New Circuit Edit and Probing Options directly to FET Device on Ultra Thin Silicon Backside processed by Focused Ion Beam | Rudolf Schlangen {Rudolf Schlangen Dblpcfxfdg}; Uwe Kerst {Uwe Kerst Dblpabxbded}; Christian Boit {Christian Boit Dblpgjxcfgh}
+Dynamic Optical Circuit Analysis for IC Design Debug | Félix Beaudoin {Félix Beaudoin Dblpiixfabj}; Jean-Philippe Roux; Kevin Sanchez {Kevin Sanchez Dblpcfxgddb}; Philippe Perdu {Philippe Perdu Dblpfjxdefa}
+@session Special Session on FPGAs and Debug | 
+We're on the board... what now? Solving the Visibility issue in FPGA Prototyping | Mario Larouche {Mario Larouche Dblpbjixajcd}; Doug Amos {Doug Amos Dblphbxehdb}
+Programmable Logic Core Based Post-Silicon Debug For SoCs | Bradley R. Quinton {Bradley R. Quinton Dblpijxgjej}; Steven J. E. Wilton {Steven J. E. Wilton Dblpwxstevenjewilton}
+Exploring Infrastructure IPs to Enhance Configurable Logic Reliability | Lorenzo Calì {Lorenzo Calì Dblpcaexhbcd}; Stefania Stucchi; Marco Scipioni {Marco Scipioni Dblpdbfxjcde}; Stefano Pucillo {Stefano Pucillo Dblpccxbacic}
